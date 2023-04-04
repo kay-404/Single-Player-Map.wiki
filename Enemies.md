@@ -5,7 +5,7 @@ The Grunt is an enemy that was designed to be a killing machine. These are soldi
 
 
 # Melee
-Spawn jump at the player dealing it's damage this way. Careful when killing one because they explode when they are killed that can cause a lot of damage if the player is too close by.
+Spawn jump at the player dealing it's damage this way. Careful when killing one because they explode once they die, this explosion can cause a lot of damage if the player is too close by.
 
 ![image](https://user-images.githubusercontent.com/92825245/229653035-e0922af4-240c-4d1c-8a27-4b066bdff5c9.png)
 
