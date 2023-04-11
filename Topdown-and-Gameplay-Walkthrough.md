@@ -3,8 +3,7 @@
 
 
 # Patient Room
-![topdown1](https://user-images.githubusercontent.com/92825245/231252155-de4d8490-92a0-4f9e-bafe-b2e46a48f45f.jpg)
-![key1](https://user-images.githubusercontent.com/92825245/231252135-cfb40d19-2cbc-4dc3-9435-a28aebbffc47.jpg)
+![topdown1](https://user-images.githubusercontent.com/92825245/231252155-de4d8490-92a0-4f9e-bafe-b2e46a48f45f.jpg) ![key1](https://user-images.githubusercontent.com/92825245/231252135-cfb40d19-2cbc-4dc3-9435-a28aebbffc47.jpg)
 ## Walkthrough
 
 # Control Center
