@@ -1,0 +1,2 @@
+The finished map is here: https://github.com/kay-404/Single-Player-Map/releases/tag/v.1.0.0
+Here's a video walkthrough where I explain why I made the choices I did and some secrets of the map: https://youtu.be/VkAgH5C9kpY
