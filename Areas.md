@@ -33,7 +33,7 @@ The key for the elevator can be found here. The ogres can also be found in this 
 
 # Basement
 ### Narrative
-The elevator goes down into the basement, there are cages for the experiments, storage rooms, and other miscellaneous rooms that the scientists didn't want people to see. 
+The elevator goes down into the basement, there are more experiments here that roam the empty halls. There seems to be a room hidden here that keeps a wild beast at bay.
 ### Gameplay
 The player needs a key to access the elevator. The basement has many rooms and secrets for the player to explore. 
 
